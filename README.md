@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Anil 👋
 
-<!--
-**anilrayapati/anilrayapati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 PL/SQL Developer | ☁️ AWS Administrator | 🚀 Aspiring DevOps Engineer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Oracle SQL & PL/SQL Developer
+- AWS (EC2, S3, IAM, CloudWatch)
+- Linux & Shell Scripting
+- Git & GitHub
+- Basic Docker
+
+---
+
+## 📂 Projects
+
+### 🔹 PL/SQL Projects
+- Oracle 11i Migration  to IGLANCE
+- R12 GL Archival
+
+### 🔹 AWS Project
+- AWS Infrastructure Setup (EC2, S3, IAM, Monitoring)
+
+---
+
+## 🚀 Career Goal
+Transitioning from PL/SQL Developer to DevOps Engineer
+
+---
+
+## 📫 Contact
+- Email: anil.rayapati97@gmail.com
+
