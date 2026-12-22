@@ -8,8 +8,8 @@ I'm a Cloud & DevOps Engineer passionate about AWS Cloud Infrastructure, DevOps 
 
 ## 👨‍💻 About Me
 
-- 💼 3 years of overall IT experience.
-- ☁️ Experience in AWS Cloud Infrastructure.
+- 💼 5 years of overall IT experience.
+- ☁️ 3 Years of Experience in AWS Cloud Infrastructure.
 - 🚀 Interested in DevOps engineering and automation.
 - 🔧 Hands-on experience with Terraform, Jenkins, Docker, and Kubernetes (EKS).
 - 🐧 Familiar with Linux administration.
